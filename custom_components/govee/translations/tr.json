@@ -1,0 +1,38 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Govee Bağlantısı",
+        "description": "Govee API Anahtarınızı girin (Govee Home Uygulaması -> Profil -> Ayarlar -> Apply for API Key). E-posta ve şifre isteğe bağlıdır, oda bilgilerini çekmek için kullanılır.",
+        "data": {
+          "api_key": "Govee API Anahtarı",
+          "email": "Govee E-posta (İsteğe Bağlı)",
+          "password": "Govee Şifre (İsteğe Bağlı)",
+          "scan_interval": "Güncelleme Aralığı (saniye)",
+          "ignore_groups": "Sanal Grupları Yoksay (GeneralGroup, DreamView vb.)",
+          "enable_scenes": "Hazır ve DIY Sahneleri Yükle"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Govee API'sine bağlanılamadı. İnternet bağlantınızı kontrol edip tekrar deneyin.",
+      "invalid_auth": "Geçersiz Govee API Anahtarı.",
+      "unknown": "Beklenmeyen bir hata oluştu."
+    },
+    "abort": {
+      "already_configured": "Bu Govee hesabı zaten yapılandırılmış."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Govee Seçenekleri",
+        "data": {
+          "scan_interval": "Güncelleme Aralığı (saniye)",
+          "ignore_groups": "Sanal Grupları Yoksay (GeneralGroup, DreamView vb.)",
+          "enable_scenes": "Hazır ve DIY Sahneleri Yükle"
+        }
+      }
+    }
+  }
+}

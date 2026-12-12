@@ -1,0 +1,38 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to Govee",
+        "description": "Enter your Govee API Key (from Govee Home App -> Profile -> Settings -> Apply for API Key). Email and password are optional and used for room names.",
+        "data": {
+          "api_key": "Govee API Key",
+          "email": "Govee Email (Optional)",
+          "password": "Govee Password (Optional)",
+          "scan_interval": "Polling Interval (seconds)",
+          "ignore_groups": "Ignore Virtual Groups (GeneralGroup, DreamView, etc.)",
+          "enable_scenes": "Load Preset & DIY Scenes"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect to Govee API. Please check your internet connection and try again.",
+      "invalid_auth": "Invalid Govee API Key.",
+      "unknown": "Unexpected error occurred."
+    },
+    "abort": {
+      "already_configured": "This Govee account is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Govee Options",
+        "data": {
+          "scan_interval": "Polling Interval (seconds)",
+          "ignore_groups": "Ignore Virtual Groups (GeneralGroup, DreamView, etc.)",
+          "enable_scenes": "Load Preset & DIY Scenes"
+        }
+      }
+    }
+  }
+}

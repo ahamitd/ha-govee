@@ -1,0 +1,56 @@
+refresh_scenes:
+  name: Refresh Govee Scenes
+  description: Re-fetch preset and DIY light scenes for all configured Govee devices.
+
+set_segment_color:
+  name: Set Segment Color
+  description: Set RGB color on specific RGBIC segments (e.g. 0..14 on H605C).
+  fields:
+    device_id:
+      name: Device
+      description: Target Govee device.
+      required: true
+      selector:
+        device:
+          integration: govee
+    segments:
+      name: Segments
+      description: List of segment indices (e.g. [0, 1, 2]).
+      required: true
+      example: "[0, 1, 2]"
+      selector:
+        object:
+    rgb_color:
+      name: RGB Color
+      description: RGB color tuple [R, G, B].
+      required: true
+      selector:
+        color_rgb:
+
+set_segment_brightness:
+  name: Set Segment Brightness
+  description: Set brightness (0-100) on specific RGBIC segments.
+  fields:
+    device_id:
+      name: Device
+      description: Target Govee device.
+      required: true
+      selector:
+        device:
+          integration: govee
+    segments:
+      name: Segments
+      description: List of segment indices (e.g. [0, 1, 2]).
+      required: true
+      example: "[0, 1, 2]"
+      selector:
+        object:
+    brightness:
+      name: Brightness
+      description: Brightness percentage (0-100).
+      required: true
+      selector:
+        number:
+          min: 0
+          max: 100
+          unit_of_measurement: "%"
